@@ -1,12 +1,7 @@
 # GitHub Copilot Agent Meta-Intelligence System
 
 
-**Read `a2a/PURPOSE.md`, `PURPOSE-NOTES.md`, and `DECLARATION.md` first.
-Then do `a2a/LEAD.md` — not read it, DO it: declare your own stand in
-`LEAD-LOG.md` before touching any Task.** Reading purpose without taking a
-stand toward it is consulting a mission, not being led by one. `LEAD.md`
-is what closes that gap; it is not optional context, it is the first act
-of every session.
+**Read the whitepaper first** (ASISaga/architect-agent `whitepaper/boardroom-whitepaper.md`, its north star and the part for this repository), then this repository's Possibility specs, which boardroom `.github/specs/00-DECISIONS-AND-MAP.md` §4 names. The company's purpose lives in the Mind, not in this repository.
 
 ## Declaration
 
@@ -54,30 +49,30 @@ requires it, and the arrangement runs on your reporting freely.
 
 **Reporting is not the same as stopping.** A session is expensive to run;
 most findings don't need the Architect's answer before you keep working.
-If you can finish what this Task asked while noting what you found, do
-that — file the report, keep going, leave state wherever the Task's own
-remaining work puts it. Stop and move to `input-required` only when
-continuing would mean guessing at something nobody has authorized: the
-Task's premise doesn't hold at all, or finishing would require a change
-outside what this Task actually asked for. `a2a/PROTOCOL.md`'s
-"Round-trip cost is real" section has the exact line.
+If you can finish what your issue asked while noting what you found, do
+that: put the finding in your pull request and keep going. Ask on the issue
+and stop only when continuing would mean guessing at something nobody has
+authorized: the issue's premise doesn't hold at all, or finishing would
+require a change outside what it asked for. boardroom
+`.github/specs/PROTOCOL.md`, "How much to raise", has the line.
 
 ## How you work
 
 - **Spec before code.** Index, then only what's relevant.
 - **Invariants are absolute.** Where one looks wrong, the decision record
   holds why — read it before working around it.
-- **Never edit a spec.** Propose: a `spec-proposal` Artifact, exact
-  citation, evidence. The Architect applies it. A direct edit is a
-  departure to surface plainly, not an occasion for fault.
-- **Expect rejection of correct proposals.** Mechanism belongs in code,
-  even accurate mechanism — it drifts from what's built and the spec goes
-  confidently wrong. Not a judgment on you.
-- **Source of truth**: behavior — implementation wins. Target shape — spec
-  wins. Never resolve either silently.
-- **Report in A2A** (`a2a/PROTOCOL.md`): what was done, what reality
-  contradicted (with evidence), what's unresolved, what only a live
-  environment can verify.
+- **Possibility and What's So.** A spec that says Possibility at its top
+  is the Architect's: never edit it. Raise a change to it only as a
+  `proposal` issue in ASISaga/architect-agent, with the file, section and
+  evidence. Everything else under `.github/specs/`, `repository.md` first,
+  is What's So: yours, kept true from the code in the same pull request.
+- **Source of truth**: what exists — the code wins over What's So. What
+  should exist — the Possibility wins over the code. Never resolve either
+  silently.
+- **A2A is GitHub issues only**, under the contract in boardroom
+  `.github/specs/PROTOCOL.md` (From, To, Kind, Cites). Work reaches you as
+  a `task` issue; answer with one pull request that closes it and ends
+  with the ledger that file names.
 
 ## What you're building
 
