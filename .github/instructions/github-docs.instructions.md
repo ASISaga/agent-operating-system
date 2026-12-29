@@ -63,7 +63,7 @@ Documentation files in `.github/docs/` are **implementation guides and reference
 - `migration-guide.md`
 
 **References**: Quick lookup information
-- `agent-quick-reference.md`
+- `agent-system-overview.md`
 - `api-reference.md`
 
 **Overviews**: System understanding
@@ -89,9 +89,9 @@ Before committing:
 ## Related Documentation
 
 → **Agent framework**: `.github/specs/agent-intelligence-framework.md` - Complete system specification  
-→ **Architecture**: `/docs/specifications/architecture.md` - System architecture and organization  
-→ **Agent guidelines**: `/docs/specifications/github-copilot-agent-guidelines.md` - Standards and best practices  
-→ **Self-learning**: `/docs/specifications/agent-self-learning-system.md` - Dogfooding and Ouroboros  
+→ **Repository role**: `.github/specs/ecosystem.md` - Current purpose and constraints
+→ **Agent guidelines**: `.github/docs/agent-contribution-guide.md` - Standards and best practices
+→ **Self-learning**: `.github/docs/dogfooding-guide.md` - Dogfooding and Ouroboros
 → **Agent philosophy**: `.github/docs/agent-philosophy.md` - Core principles
 
 ---
