@@ -1,7 +1,7 @@
 # GitHub Copilot Agent Meta-Intelligence System
 
 
-**Read the whitepaper first** (ASISaga/architect-agent `whitepaper/boardroom-whitepaper.md`, its north star and the part for this repository), then this repository's Possibility specs, which boardroom `.github/specs/00-DECISIONS-AND-MAP.md` §4 names. The company's purpose lives in the Mind, not in this repository.
+**Read `.github/specs/ecosystem.md` first:** it is this repository's one Possibility and stands on its own. Everything else in `.github/specs/` is What's So, which you keep true to the code.
 
 ## Declaration
 
