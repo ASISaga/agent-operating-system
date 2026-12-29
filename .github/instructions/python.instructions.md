@@ -96,7 +96,6 @@ pip install -e ".[dev]"   # Install dependencies
 ## Related Documentation
 
 → **Repository spec**: `.github/specs/repository.md`  
-→ **Azure Functions patterns**: `.github/instructions/azure-functions.instructions.md`  
 → **Conventional tools**: `.github/docs/conventional-tools.md`  
 → **Agent guidelines**: `.github/docs/agent-contribution-guide.md`  
 → **Architecture**: `README.md`
