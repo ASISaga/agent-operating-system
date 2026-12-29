@@ -1,59 +1,15 @@
+[submodule "aos-infra"]
+path = aos-infra
+url = https://github.com/ASISaga/aos-infra.git
+
 [submodule "aos-kernel"]
 path = aos-kernel
 url = https://github.com/ASISaga/aos-kernel.git
-
-[submodule "aos-infrastructure"]
-path = aos-infrastructure
-url = https://github.com/ASISaga/aos-infrastructure.git
 
 [submodule "aos-intelligence"]
 path = aos-intelligence
 url = https://github.com/ASISaga/aos-intelligence.git
 
-[submodule "aos-dispatcher"]
-path = aos-dispatcher
-url = https://github.com/ASISaga/aos-dispatcher.git
-
 [submodule "aos-client-sdk"]
 path = aos-client-sdk
 url = https://github.com/ASISaga/aos-client-sdk.git
-
-[submodule "purpose-driven-agent"]
-path = purpose-driven-agent
-url = https://github.com/ASISaga/purpose-driven-agent.git
-
-[submodule "leadership-agent"]
-path = leadership-agent
-url = https://github.com/ASISaga/leadership-agent.git
-
-[submodule "ceo-agent"]
-path = ceo-agent
-url = https://github.com/ASISaga/ceo-agent.git
-
-[submodule "cfo-agent"]
-path = cfo-agent
-url = https://github.com/ASISaga/cfo-agent.git
-
-[submodule "cto-agent"]
-path = cto-agent
-url = https://github.com/ASISaga/cto-agent.git
-
-[submodule "cso-agent"]
-path = cso-agent
-url = https://github.com/ASISaga/cso-agent.git
-
-[submodule "cmo-agent"]
-path = cmo-agent
-url = https://github.com/ASISaga/cmo-agent.git
-
-[submodule "aos-realm-of-agents"]
-path = aos-realm-of-agents
-url = https://github.com/ASISaga/aos-realm-of-agents.git
-
-[submodule "aos-mcp-servers"]
-path = aos-mcp-servers
-url = https://github.com/ASISaga/aos-mcp-servers.git
-
-[submodule "business-infinity"]
-path = business-infinity
-url = https://github.com/ASISaga/business-infinity.git

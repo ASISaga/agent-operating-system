@@ -1,5 +1,8 @@
 # Requirements: Merge Parent Directories into Submodules
 
+> **Archived historical plan.** These completed migration requirements do not
+> describe the current repository or member contracts.
+
 ## Context
 
 The `agent-operating-system` repository contains both:

@@ -1,7 +1,7 @@
 # Agent Dogfooding Guide
 
 **Version**: 2.0  
-**Last Updated**: 2026-03-07  
+**Last Updated**: 2026-12-29
 **Status**: Production Active
 
 ## Overview
@@ -141,7 +141,7 @@ This guide explains how the GitHub Copilot agent system practices **dogfooding**
 
 **Example:**
 ```bash
-./scripts/find-related-agents.sh .github/specs/workflows.md
+./scripts/find-related-agents.sh .github/specs/agents.md
 ```
 
 **Output:**
@@ -297,8 +297,7 @@ The pattern has 3 variants:
 
 Use the pattern defined in the spec for all implementations.
 
-→ **Complete patterns**: `.github/specs/workflows.md`
-→ **Enterprise capabilities**: `.github/specs/enterprise-capabilities.md`
+→ **Agent file patterns**: `.github/specs/agents.md`
 ```
 
 ### 2. Minimal Examples Inline
@@ -317,7 +316,7 @@ Use the pattern defined in the spec for all implementations.
 
 ### 4. Apply Dogfooding Principles
 For each agent type:
-- **Workflow/domain agents**: Minimize inline implementation details, reference `.github/specs/workflows.md`
+- **Agent definitions**: Minimize inline implementation details, reference `.github/specs/agents.md`
 - **Docs agents**: Reference specs, don't duplicate; invoke `documentation-manager-agent`
 - **Meta-intelligence agents**: Use validation scripts, track metrics; invoke `agent-evolution-agent`
 

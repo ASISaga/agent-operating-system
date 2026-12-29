@@ -21,27 +21,86 @@ jobs:
           test -f LICENSE
           test -f .gitmodules
           test -f .github/copilot-instructions.md
+          test -f .github/specs/ecosystem.md
           test -f .github/specs/repository.md
 
-      - name: Verify all submodules are registered
+      - name: Verify generic submodules and no application runtime
         run: |
-          # Ensure every path declared in .gitmodules has a corresponding entry
           python3 - <<'EOF'
-          import re, sys
-          with open(".gitmodules") as f:
-              content = f.read()
-          paths = re.findall(r'^[\t ]*path = (.+)$', content, re.MULTILINE)
-          print(f"Registered submodules ({len(paths)}): {sorted(paths)}")
+          import configparser
+          from pathlib import Path
+          import subprocess
+          import sys
+
+          config = configparser.ConfigParser(interpolation=None)
+          config.read(".gitmodules")
+          paths = {section: config[section]["path"] for section in config.sections()}
           expected = {
-              "aos-kernel", "aos-infrastructure", "aos-intelligence",
-              "aos-dispatcher", "aos-client-sdk",
-              "purpose-driven-agent", "leadership-agent",
-              "ceo-agent", "cfo-agent", "cto-agent", "cso-agent", "cmo-agent",
-              "aos-realm-of-agents", "aos-mcp-servers", "business-infinity",
+              "aos-infra", "aos-kernel", "aos-intelligence", "aos-client-sdk",
           }
-          missing = expected - set(paths)
-          if missing:
-              print(f"ERROR: missing submodules: {missing}", file=sys.stderr)
+          if set(paths.values()) != expected:
+              print(f"ERROR: expected generic submodules {expected}, found {set(paths.values())}", file=sys.stderr)
               sys.exit(1)
-          print("All expected submodules are registered.")
+          urls = {paths[section]: config[section]["url"] for section in config.sections()}
+          expected_urls = {
+              path: f"https://github.com/ASISaga/{path}.git"
+              for path in expected
+          }
+          if urls != expected_urls:
+              print(f"ERROR: submodule URLs do not match current repository names: {urls}", file=sys.stderr)
+              sys.exit(1)
+
+          entries = subprocess.check_output(["git", "ls-files", "-s"], text=True)
+          gitlinks = {
+              line.split("\t", 1)[1]
+              for line in entries.splitlines()
+              if line.startswith("160000 ")
+          }
+          if gitlinks != expected:
+              print(f"ERROR: submodule entries {set(paths.values())} do not match gitlinks {gitlinks}", file=sys.stderr)
+              sys.exit(1)
+
+          absent = [
+              "function_app.py", "host.json", "pyproject.toml", "requirements.txt",
+              "blueprints", "Dockerfile", "docker-compose.yml", "docker-compose.yaml",
+              "azure.yaml", ".github/workflows/deploy.yml",
+          ]
+          present = [path for path in absent if Path(path).exists()]
+          if present:
+              print(f"ERROR: application or deployment artifacts remain: {present}", file=sys.stderr)
+              sys.exit(1)
+
+          repo_spec = Path(".github/specs/repository.md").read_text()
+          required_members = {
+              "aos-infra", "aos-kernel", "aos-intelligence",
+              "purpose-driven-agent", "aos-client-sdk", "realm-of-agents", "mcp",
+          }
+          missing_members = {name for name in required_members if f"[{name}]" not in repo_spec}
+          if missing_members:
+              print(f"ERROR: repository inventory is missing {missing_members}", file=sys.stderr)
+              sys.exit(1)
+
+          stale_names = {
+              "aos-dispatcher", "aos-infrastructure",
+              "aos-realm-of-agents", "aos-mcp-servers",
+          }
+          stale_members = {name for name in stale_names if f"[{name}]" in repo_spec}
+          if stale_members:
+              print(f"ERROR: retired or old repository names remain in the member inventory: {stale_members}", file=sys.stderr)
+              sys.exit(1)
+
+          workflow_dir = Path(".github/workflows")
+          workflows = [*workflow_dir.glob("*.yml"), *workflow_dir.glob("*.yaml")]
+          for workflow in workflows:
+              content = workflow.read_text().lower()
+              deployment_actions = (
+                  "azure/" + "login@",
+                  "azure/functions-" + "action@",
+                  "azd " + "deploy",
+              )
+              if any(action in content for action in deployment_actions):
+                  print(f"ERROR: Azure/Foundry deployment workflow remains: {workflow}", file=sys.stderr)
+                  sys.exit(1)
+
+          print("Generic submodules, repository inventory, and no-runtime/no-deployment checks passed.")
           EOF

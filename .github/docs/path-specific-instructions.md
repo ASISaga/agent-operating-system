@@ -41,7 +41,6 @@ description: "Brief description for agent discovery"
 | File | applyTo Pattern | Loads When Editing |
 |------|-----------------|-------------------|
 | `python.instructions.md` | `**/*.py` | Any Python file |
-| `azure-functions.instructions.md` | `src/**/*.py,function_app.py,tests/**/*.py` | Azure Functions / workflow files |
 | `docs.instructions.md` | `docs/**/*.md,*.md` | Documentation files |
 | `agents.instructions.md` | `.github/agents/*.agent.md` | Agent definition files |
 | `prompts.instructions.md` | `.github/prompts/*.prompt.md` | Prompt files |

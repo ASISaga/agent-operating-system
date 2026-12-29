@@ -1,5 +1,8 @@
 # Agent Quick Reference
 
+> **Archived historical guide.** This reference describes BusinessInfinity
+> workflows and does not apply to this repository's current scope.
+
 **Last Updated**: 2026-03-07  
 **Audience**: AI agents and contributors working with BusinessInfinity
 

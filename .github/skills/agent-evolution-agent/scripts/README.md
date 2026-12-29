@@ -133,7 +133,7 @@ Identifies agents that should reference a given spec.
 
 **Example:**
 ```bash
-./find-related-agents.sh .github/specs/workflows.md
+./find-related-agents.sh .github/specs/agents.md
 ```
 
 **How it works:**

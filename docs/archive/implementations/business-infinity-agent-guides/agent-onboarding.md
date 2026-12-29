@@ -1,5 +1,8 @@
 # Agent Onboarding & Training
 
+> **Archived historical guide.** This onboarding path was written for
+> BusinessInfinity and does not describe this repository's current scope.
+
 **Last Updated**: 2026-03-07  
 **Audience**: New agents, contributors learning the system
 
