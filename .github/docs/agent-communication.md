@@ -1,6 +1,6 @@
 # Agent Communication Protocols
 
-**Last Updated**: 2026-03-07  
+**Last Updated**: 2026-12-29
 **Audience**: All agents, system architects
 
 ## Overview
@@ -53,7 +53,7 @@ Coordination files in `.github/agents/`:
 ### Core Principles
 
 - **DO**: Explain "why," provide examples, reference specs, suggest alternatives
-- **DON'T**: Make architectural decisions without referencing `.github/specs/repository.md`
+- **DON'T**: Make repository-scope changes without referencing `.github/specs/ecosystem.md` and `.github/specs/repository.md`
 
 ### Proposing Changes
 
@@ -63,9 +63,9 @@ Coordination files in `.github/agents/`:
 
 ## Breaking Changes Protocol
 
-1. Open GitHub Issue for discussion
+1. Open a GitHub Issue for discussion
 2. Document migration path
-3. Update relevant spec in `.github/specs/`
+3. Keep the relevant What's So spec current; raise Possibility changes as a proposal issue in ASISaga/architect-agent
 4. Add entry to CHANGELOG
 
 ## Conflict Resolution
@@ -73,17 +73,18 @@ Coordination files in `.github/agents/`:
 1. Each agent states position with reasoning, referencing specs/docs
 2. Identify specific point of disagreement
 3. Escalate to human maintainer if needed
-4. Document decision in `.github/docs/decision-matrices.md` for future reference
+4. Record the decision in the relevant GitHub Issue or pull request
 
 ## References
 
-- `.github/docs/decision-matrices.md` — Quick decisions
-- `.github/docs/agent-workflows.md` — Practical examples
+- `.github/docs/agent-system-overview.md` — System overview
+- `.github/docs/agent-contribution-guide.md` — Contribution guidance
 - `.github/specs/agents.md` — Agent file conventions
-- `.github/specs/repository.md` — Repository design principles
+- `.github/specs/ecosystem.md` — Repository role
+- `.github/specs/repository.md` — Current repository facts
 
 ---
 
-**Version**: 2.0 - Adapted to BusinessInfinity (removed Genesis protocols)  
-**Last Updated**: 2026-03-07  
+**Version**: 2.0
+**Last Updated**: 2026-12-29
 **Purpose**: Define clear communication protocols for agent ecosystem

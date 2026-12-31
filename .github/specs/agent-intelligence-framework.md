@@ -672,7 +672,7 @@ npm test
 
 → **Repository-specific patterns**: Other instruction files in `.github/instructions/`  
 → **Complete guidelines**: `/docs/specifications/github-copilot-agent-guidelines.md` (if exists)  
-→ **Ecosystem architecture**: `.github/.github/docs/agent-philosophy.md` (if exists)
+→ **Ecosystem architecture**: `.github/docs/agent-philosophy.md`
 
 ---
 

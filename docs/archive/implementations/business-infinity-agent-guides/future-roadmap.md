@@ -1,5 +1,8 @@
 # Future Roadmap
 
+> **Archived historical guide.** These proposals concern the former
+> BusinessInfinity scope and are not this repository's roadmap.
+
 **Last Updated**: 2026-03-07  
 **Audience**: System architects, contributors
 

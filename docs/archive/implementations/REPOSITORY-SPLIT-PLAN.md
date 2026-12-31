@@ -1,4 +1,9 @@
-# Repository Split Plan — Agent Operating System
+# Repository Split Plan
+
+> **Archived historical plan.** This document describes the former Azure
+> Functions dispatcher architecture and the completed repository split. It is
+> not a current architecture, contract, or deployment guide; use
+> `.github/specs/ecosystem.md` for this repository's current role. — Agent Operating System
 
 **Status**: Complete  
 **Last Updated**: 2026-03-22

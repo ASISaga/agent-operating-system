@@ -1,5 +1,8 @@
 # agent-operating-system — MCP Routing and Foundry Orchestration for Boardroom
 
+> **Archived historical request.** This proposed behavior is not a contract or
+> current scope for this repository. Member repositories own their contracts.
+
 ## Objective
 
 Enable the Agent Operating System to route MCP app payloads from boardroom

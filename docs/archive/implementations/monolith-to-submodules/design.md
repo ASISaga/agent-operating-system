@@ -1,5 +1,8 @@
 # Design: Merge Parent Directories into Submodules
 
+> **Archived historical plan.** This completed migration document describes
+> the former repository layout. It is not a current architecture or contract.
+
 ## Architecture Overview
 
 ```

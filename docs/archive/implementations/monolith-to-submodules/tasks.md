@@ -1,5 +1,8 @@
 # Tasks: Merge Parent Directories into Submodules
 
+> **Archived historical plan.** These completed migration tasks do not
+> describe the current repository or member contracts.
+
 ## Task 1: Copy kernel source code (src/ → aos-kernel)
 - **Status**: Complete
 - **Description**: Copy all parent-only .py files from kernel modules to aos-kernel/src/AgentOperatingSystem/

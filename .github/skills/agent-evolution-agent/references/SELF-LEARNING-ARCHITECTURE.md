@@ -187,7 +187,7 @@ Recent Improvements:
 
 1. **Always reference specs first**
    ```markdown
-   → Complete guide: .github/specs/workflows.md
+   → Agent file requirements: .github/specs/agents.md
    ```
 
 2. **Extract, don't duplicate**

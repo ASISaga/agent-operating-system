@@ -1,5 +1,8 @@
 # Agent Workflow Guide
 
+> **Archived historical guide.** These BusinessInfinity workflows are not
+> current contracts or behavior for this repository.
+
 **Last Updated**: 2026-03-07  
 **Audience**: AI agents and contributors working with BusinessInfinity
 

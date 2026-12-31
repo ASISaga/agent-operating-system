@@ -38,31 +38,22 @@ This directory contains specifications and frameworks for the agent intelligence
   - Constitutional principles (Nine Articles) and gate definitions
   - Validation scripts and quality standards
 
-### Repository-Specific Specifications
+### Repository Possibility
+
+- **`ecosystem.md`** - Binding Possibility for this repository's 5.0 role and constraints
+  - Standalone specification; no external whitepaper is required
+  - Changes are raised as a `proposal` issue in ASISaga/architect-agent
+
+### Repository What's So
 
 - **`repository.md`** - Repository-specific spec (one per repository, same standard name)
-  - Repository name, description, and role in the ecosystem
-  - Technology stack and coding patterns
-  - Testing and validation workflows
-  - Key design principles for agents and contributors
-
-- **`workflows.md`** - Business orchestration workflow specifications
-  - Core workflows: `strategic-review`, `market-analysis`, `budget-approval`
-  - C-suite agent selection pattern and fallback strategy
-  - Reusable `c_suite_orchestration` workflow template
-  - Orchestration update handler pattern and workflow variants
-
-- **`enterprise-capabilities.md`** - Enterprise capability workflow specifications
-  - Knowledge management (`knowledge-search`)
-  - Risk governance (`risk-register`, `risk-assess`)
-  - Decision audit trail (`log-decision`)
-  - Business covenants (`covenant-create`)
-  - Agent interaction (`ask-agent`)
-  - MCP server integration (`mcp-orchestration`, `erp-search`)
+  - This repository's current role and structure
+  - Generic ecosystem repository names and roles
+  - Structural validation workflow
 
 ## Purpose
 
-Specifications define **how** systems work and **what** patterns to follow. Unlike instructions (which are path-activated for specific file types), specs are reference documents providing detailed technical specifications.
+Specifications define agent-intelligence patterns and describe the current repository. The ecosystem Possibility is in `ecosystem.md`; member repositories own their contracts and behavior.
 
 New feature specs are created using the Spec Manager Agent and its three SDD workflows.
 
@@ -73,10 +64,9 @@ New feature specs are created using the Spec Manager Agent and its three SDD wor
 
 Reference these specs when:
 - Creating new agents, prompts, or skills
-- Understanding system architecture
+- Understanding repository scope and ecosystem membership
 - Implementing validation workflows
 - Adapting system to new repositories
-- Learning repository-specific patterns
 - Creating or updating feature specifications
 
 → **Agent philosophy**: `.github/docs/agent-philosophy.md`
