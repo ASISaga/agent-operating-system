@@ -33,6 +33,11 @@ These are the current GitHub repository names and their roles:
 Repository names and roles are an inventory only; member repositories own
 their specifications and implementation details.
 
+The inventory is broader than the configured submodules. `.gitmodules`
+currently links `aos-infra`, `aos-kernel`, `aos-intelligence`, and
+`aos-client-sdk`; the other listed repositories are named here without being
+submodules.
+
 ## Repository contents
 
 - `.github/specs/ecosystem.md` states the binding role and requirements.
@@ -57,11 +62,11 @@ build, deployment, or runtime test suite belongs to this repository.
 
 ## AOS5 audit
 
-| Requirement | Finding | Disposition |
+| Requirement | Current state | Finding and evidence |
 |---|---|---|
-| AOS5-1 | The repository contained a Function App, runtime configuration, packaging files, and an Azure deployment workflow. | Removed those artifacts; retained structural GitHub CI. Fixed in PR #90. |
-| AOS5-2 | The previous repository map listed company- and seat-specific repositories alongside generic members and described obsolete roles. | Replaced it with the current generic repository names and one-line roles above. Fixed in PR #90. |
-| AOS5-3 | The submodule inventory included retired `aos-dispatcher` and repositories listed under old names. | Removed the retired member and updated the submodule inventory to current generic names. Historical mentions remain in archived records and audit context, not in the member inventory. Fixed in PR #90. |
-| AOS5-4 | Active documentation and specifications described dispatcher APIs, runtime configuration, and BusinessInfinity behavior. | Removed those active contracts and behavior descriptions; member repositories own them. The completed migration plan is archived as historical context. Fixed in PR #90. |
+| AOS5-1 | PASS | Removed the root Function App, `blueprints/`, `host.json`, Python package/dependency manifests, deployment workflow, and its Azure helper scripts. CI checks the absence of runtime and Azure/Foundry deployment artifacts. |
+| AOS5-2 | PASS locally; external names not fully verifiable | The inventory names each generic member and role as stated by the Possibility, and CI checks the local inventory. The inventory is distinct from the smaller configured-submodule list. GitHub search/API did not resolve every member for this caller; inaccessible and nonexistent repositories are indistinguishable, so this is not evidence that the Possibility is stale. |
+| AOS5-3 | PASS | Removed the retired dispatcher submodule and old-name members. `.gitmodules` and tracked gitlinks use `aos-infra`, `aos-kernel`, `aos-intelligence`, and `aos-client-sdk`. Old names remain only in the Possibility's retired-name notice, this audit history, and archived records—not as members. CI checks current submodule names and the member inventory. |
+| AOS5-4 | PASS | Removed active dispatcher API/configuration/deployment guides and BusinessInfinity workflow specs/guides. Historical migration and proposal records are explicitly archived. Current repository docs direct readers to member-owned specifications for contracts and behavior. |
 
-No proposal issues were needed; each finding was resolved within this repository.
+No evidence was found that the Possibility is stale, so no proposal issue was needed. No member repository's behavior or contract changed: `aos-infra` retains the prior infrastructure gitlink commit under its current path; `aos-kernel`, `aos-intelligence`, and `aos-client-sdk` gitlinks are unchanged; `purpose-driven-agent`, `realm-of-agents`, and `mcp` are inventory entries only. The retired `aos-dispatcher` reference was removed without changing its upstream repository.

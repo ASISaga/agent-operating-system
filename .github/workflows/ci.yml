@@ -71,6 +71,11 @@ jobs:
               sys.exit(1)
 
           repo_spec = Path(".github/specs/repository.md").read_text()
+          for requirement in ("AOS5-1", "AOS5-2", "AOS5-3", "AOS5-4"):
+              if f"| {requirement} | PASS" not in repo_spec:
+                  print(f"ERROR: repository audit must record current state for {requirement}", file=sys.stderr)
+                  sys.exit(1)
+
           required_members = {
               "aos-infra", "aos-kernel", "aos-intelligence",
               "purpose-driven-agent", "aos-client-sdk", "realm-of-agents", "mcp",
